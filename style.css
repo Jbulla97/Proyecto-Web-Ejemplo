@@ -1,12 +1,16 @@
 h1{
-    color: whitesmoke;
+    color: black;
     text-align: center;
+    border-radius: 12px 12px 12px 12px;
+    background-color: whitesmoke;
 }
 
 p{
-    display: flex;
+    display: grid;
     color: antiquewhite;
     text-align: center;
+    font-style: italic;
+    font-display: block;
 }
 
 body{
