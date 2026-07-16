@@ -13,6 +13,12 @@ p{
     font-display: block;
 }
 
+span{
+    color: antiquewhite;
+    font-style: oblique;
+}
+
 body{
     background-color: black;
 }
+
