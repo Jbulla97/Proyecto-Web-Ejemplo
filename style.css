@@ -4,8 +4,9 @@ h1{
 }
 
 p{
+    display: flex;
     color: antiquewhite;
-    text-align: justify;
+    text-align: center;
 }
 
 body{
